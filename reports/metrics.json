@@ -1,0 +1,16 @@
+{
+  "logistic_regression": {
+    "roc_auc": 0.9856,
+    "pr_auc": 0.7416
+  },
+  "xgboost": {
+    "roc_auc": 0.9743,
+    "pr_auc": 0.7924,
+    "threshold": 0.828,
+    "alerts_raised": 64,
+    "frauds_caught": 57,
+    "frauds_total": 75,
+    "precision_on_test": 0.891,
+    "fraud_amount_caught_pct": 65.9
+  }
+}
